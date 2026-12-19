@@ -1,0 +1,7 @@
+,test,statistic,dof,p_value,effect,effect_size,closest_pairs
+01_category_distribution,chi-square goodness of fit,36570.33402421216,26,0.0,max/min ratio,13.362565445026178,
+02_missing_descriptions,chi-square independence,43518.818405550795,26,0.0,Cramér's V,0.7158858583089202,
+03_text_length,Kruskal-Wallis,34685.63689273937,26,0.0,epsilon²,0.4084747911763454,
+04_languages,chi-square independence,1309.8887506352987,78,7.66362794707694e-223,Cramér's V,0.26976211234626074,
+05_category_similarity,paired Wilcoxon,3480145.0,,2.27703358688044e-151,share closest to own category,0.6883333333333334,"{'1560-2582': 0.8, '1280-1281': 0.79, '1560-2060': 0.75, '1280-1302': 0.75, '1560-2585': 0.74}"
+06_image_content,Kruskal-Wallis,608.105714244323,26,1.213391672887555e-111,epsilon²,0.1501866421942018,
